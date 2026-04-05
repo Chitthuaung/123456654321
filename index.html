@@ -62,6 +62,8 @@
             display: none; min-height: 100vh;
             background: url('bg.jpg') no-repeat center center fixed;
             background-size: cover; padding: 20px; text-align: center;
+            
+            
         }
         .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
         .gallery img, .v-grid video { 
@@ -104,10 +106,10 @@
     <audio id="s4" src="alarm4.mp3"></audio>
 
     <div id="login-page">
-        <video autoplay muted loop id="bg-video"><source src="bgvideo.mp4" type="video/mp4"></video>
+        <video autoplay muted loop id="bg-video"><source src="bgvideoclass="".mp4" type="video/mp4"></video>
         <div class="glass-box">
-            <h2 style="margin-bottom:15px;">Enter Password</h2>
-            <input type="password" id="passInput" placeholder="write 6-letter BIRTHDAY">
+            <h3 style="margin-bottom:15px;">Enter Password</h3>
+            <input type="password" id="passInput" placeholder="write 6-letter">
             <button class="btn-enter" onclick="checkLogin()">Enter</button>
         </div>
     </div>
@@ -115,29 +117,33 @@
     <div id="main-page">
         <div id="content-block">
             <div class="gallery">
-                <img src="b1.jpg"><img src="b2.jpg">
-                <img src="b3.jpg"><img src="b4.jpg">
-                <img src="b5.jpg"><img src="b6.jpg">
-                <img src="b7.jpg"><img src="b8.jpg">
-            </div>
-            <div class="v-grid">
-                <video src="bgvideo.mp4" controls></video>
-                <video src="bgvideo.mp4" controls></video>
+      <img src="b1.jpg"><img src="b2.jpg">
+      <img src="b3.jpg"><img src="b4.jpg">
+      <img src="b5.jpg"><img src="b6.jpg">
+      <img src="b7.jpg"><img src="b8.jpg">
+      </div>
+      
+   <div class="v-grid">
+        <video src="bgvideo.mp4" controls></video>
+        <video src="bgvideo.mp4" controls></video>
             </div>
         </div>
 
         <div class="timer-container" id="timerBox">
-            <p style="font-size: 12px; color: #ccc;">TARGET TIME</p>
+            <p style="font-size: 12px; color: #ccc;">သတ်မှတ်ချိန်ပြည့်ပါကSocialMedia ပေါ်ရောက်မည်။  </p>
+            <p style="font-size: 12px; color: #ccc;">
+              Stop Password ဖြင့်ရပ်တန့်နိုင်သည်။ </p>
+            
             <div id="timer-display">00ရက်, 00:00:00</div>
             <div id="input-zone">
-                <input type="password" id="stopCode" placeholder="Stop Code">
+                <input type="password" id="stopCode" placeholder="Stop Password">
                 <button class="btn-enter" style="background:#444;" onclick="checkStopTimer()">Stop Timer</button>
             </div>
         </div>
     </div>
 
     <script>
-        const targetDate = new Date("April 5, 2026 22:00:00").getTime();
+        const targetDate = new Date("April 18, 2026 22:00:00").getTime();
         let isStopped = false;
         let timerInterval;
 
@@ -196,7 +202,7 @@
             const timerBox = document.getElementById('timerBox');
             const timerDisplay = document.getElementById('timer-display');
 
-            if(code === "654321") {
+            if(code === "123690") {
                 isStopped = true;
                 clearInterval(timerInterval);
                 document.getElementById('s4').play();
