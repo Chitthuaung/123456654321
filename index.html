@@ -62,8 +62,6 @@
             display: none; min-height: 100vh;
             background: url('bg.jpg') no-repeat center center fixed;
             background-size: cover; padding: 20px; text-align: center;
-            
-            
         }
         .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
         .gallery img, .v-grid video { 
@@ -106,7 +104,7 @@
     <audio id="s4" src="alarm4.mp3"></audio>
 
     <div id="login-page">
-        <video autoplay muted loop id="bg-video"><source src="bgvideoclass="bgvideo.mp4" type="video/mp4"></video>
+        <video autoplay muted loop id="bg-video"><source src="bgvideo.mp4" type="video/mp4"></video>
         <div class="glass-box">
             <h3 style="margin-bottom:15px;">Enter Password</h3>
             <input type="password" id="passInput" placeholder="write 6-letter">
@@ -143,7 +141,7 @@
     </div>
 
     <script>
-        const targetDate = new Date("April 18, 2026 22:00:00").getTime();
+        const targetDate = new Date("April 13, 2026 22:00:00").getTime();
         let isStopped = false;
         let timerInterval;
 
@@ -164,7 +162,7 @@
         };
 
         function checkLogin() {
-            if(document.getElementById('passInput').value === "123456") {
+            if(document.getElementById('passInput').value === "342026") {
                 document.getElementById('s2').play();
                 document.getElementById('login-page').style.display = 'none';
                 document.getElementById('main-page').style.display = 'block';
